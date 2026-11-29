@@ -62,8 +62,8 @@ github.com/facebookincubator/go-belt v0.0.0-20250308011339-62fb7027b11f h1:MlG3P
 github.com/facebookincubator/go-belt v0.0.0-20250308011339-62fb7027b11f/go.mod h1:ATrLnViIvvcC4AbrF7g/s2MXJPfl6+MEQNCXwKOIB+M=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
 github.com/fatih/color v1.19.0/go.mod h1:zNk67I0ZUT1bEGsSGyCZYZNrHuTkJJB+r6Q9VuMi0LE=
-github.com/fetchurl/fetchurl v0.0.0-20261118141047-28c2ace880da h1:3RHn1NV6e2zZ9xt8Xeu7P1e+CnFFsvljeix3CHy73oY=
-github.com/fetchurl/fetchurl v0.0.0-20261118141047-28c2ace880da/go.mod h1:+4lDJG/idFLKctgMQXUwPc+m9IQUuJ+DyGrJ1i11THg=
+github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c h1:VCR25RRhzljXRVHMGD8JtbUPyIZJB3dUkfM82k+Uvbk=
+github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c/go.mod h1:+4lDJG/idFLKctgMQXUwPc+m9IQUuJ+DyGrJ1i11THg=
 github.com/fsnotify/fsnotify v1.9.0 h1:2Ml+OJNzbYCTzsxtv8vKSFD9PbJjmhYF14k/jKC7S9k=
 github.com/fsnotify/fsnotify v1.9.0/go.mod h1:8jBTzvmWwFyi3Pb8djgCCO5IBqzKJ/Jwo8TRcHyHii0=
 github.com/gdamore/encoding v1.0.0/go.mod h1:alR0ol34c49FCSBLjhosxzcPHQbf2trDkoo5dl+VrEg=
@@ -113,8 +113,8 @@ github.com/lewtec/leaven v0.0.0-20260814142252-666e23083398 h1:WZkGYLNpijUbXwtha
 github.com/lewtec/leaven v0.0.0-20260814142252-666e23083398/go.mod h1:dm9Ri4N6fnxAcLFsAx9mJyy4mwuF9aLJesoB/G4SjiA=
 github.com/lewtec/leaven-tree-sitter/grammar v0.0.0-20260927175155-6b7c6c643bc9 h1:1kN9A+oHokqYbcH+xVcCukoJLX2KZnLsyS5T4yQUWDw=
 github.com/lewtec/leaven-tree-sitter/grammar v0.0.0-20260927175155-6b7c6c643bc9/go.mod h1:OxqZKICIWGwyxFEx8Wri6I4DCUU7lg0tSLzX73tkHQ8=
-github.com/lewtec/lewkit v0.0.0-20261126183604-afe0a0bb5b5b h1:zxs5n7xblBJ15mXxg+6nzgXos5Dltxj60DdbDOe5YOY=
-github.com/lewtec/lewkit v0.0.0-20261126183604-afe0a0bb5b5b/go.mod h1:qvnfbl+Iyg0MVHtDsqwf83rN9KHF7eoJedG/ilh/Ufk=
+github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a h1:PdAcIC8fVsuB3lhOq2q0nT/g/7VnpHdw2TkyaNqxhEo=
+github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a/go.mod h1:398/HfcYXq4HhjKRHKHt/Hsry65W+/qAvbYFt+li8mI=
 github.com/lewtec/wazero-tree-sitter/grammar v0.0.0-20260927175003-766673523e06 h1:qYGqfJ5fiQeRfSxsvcOwVbADQsZy8raGYr6l1EpaaOc=
 github.com/lewtec/wazero-tree-sitter/grammar v0.0.0-20260927175003-766673523e06/go.mod h1:xwgf7PJSOWRAqcuffR314NyyEYgsyeTP/Y1FxvykQBk=
 github.com/lib/pq v1.12.3 h1:tTWxr2YLKwIvK90ZXEw8GP7UFHtcbTtty8zsI+YjrfQ=
