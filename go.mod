@@ -5,7 +5,8 @@ go 1.27.0
 require (
 	cuelang.org/go v0.17.1
 	github.com/a-h/templ v0.3.1020
-	github.com/alecthomas/chroma/v2 v2.27.0
+	github.com/alecthomas/chroma/v2 v2.24.1
+	github.com/alecthomas/chroma/v3 v3.1.0
 	github.com/dslipak/pdf v0.0.2
 	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
 	github.com/mattn/go-isatty v0.0.24
@@ -37,7 +38,8 @@ require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cockroachdb/apd/v3 v3.2.3 // indirect
 	github.com/cyphar/filepath-securejoin v0.5.1 // indirect
-	github.com/dlclark/regexp2/v2 v2.5.2 // indirect
+	github.com/dlclark/regexp2 v1.12.0 // indirect
+	github.com/dlclark/regexp2/v2 v2.10.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/ebitengine/purego v0.11.0 // indirect
 	github.com/emicklei/proto v1.14.3 // indirect
