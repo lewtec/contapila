@@ -5,10 +5,10 @@ import (
 	"html"
 	"strings"
 
-	"github.com/alecthomas/chroma/v2"
-	chromahtml "github.com/alecthomas/chroma/v2/formatters/html"
-	"github.com/alecthomas/chroma/v2/lexers"
-	"github.com/alecthomas/chroma/v2/styles"
+	"github.com/alecthomas/chroma/v3"
+	chromahtml "github.com/alecthomas/chroma/v3/formatters/html"
+	"github.com/alecthomas/chroma/v3/lexers"
+	"github.com/alecthomas/chroma/v3/styles"
 )
 
 // highlightSource returns chroma HTML for src in language lang.
@@ -34,7 +34,7 @@ func highlightSource(src, lang string) string {
 		lexer = lexers.Fallback
 	}
 	lexer = chroma.Coalesce(lexer)
-	it, err := lexer.Tokenise(nil, src)
+	it, err := lexer.Tokenise(src)
 	if err != nil {
 		return plainPre(src)
 	}
