@@ -8,7 +8,7 @@ require (
 	github.com/a-h/templ v0.3.1070
 	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/dslipak/pdf v0.0.2
-	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
+	github.com/lewtec/lewkit v0.0.0-20261216122621-f01be884f759
 	github.com/mattn/go-isatty v0.0.24
 	github.com/modernc-tree-sitter/ccgo-tree-sitter/grammar v0.0.0
 	github.com/modernc-tree-sitter/ccgo-tree-sitter/grammar/beancount v0.0.0-20260713221032-8673315d25fc
