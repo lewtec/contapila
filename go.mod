@@ -4,7 +4,8 @@ go 1.27.0
 
 require (
 	cuelang.org/go v0.17.1
-	github.com/a-h/templ v0.3.1118
+	// Pinned below v0.3.1100: lewkit's generated templ code still uses templ.ResolveAttributeValue and templ.JoinURLErrs, which v0.3.1100 removed.
+	github.com/a-h/templ v0.3.1070
 	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/dslipak/pdf v0.0.2
 	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
@@ -22,7 +23,7 @@ require (
 require (
 	charm.land/bubbletea/v2 v2.0.7 // indirect
 	github.com/AndroidGoLab/binder v0.0.9 // indirect
-	github.com/a-h/parse v0.0.42 // indirect
+	github.com/a-h/parse v0.0.0-20250122154542-74294addb73e // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.0 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
