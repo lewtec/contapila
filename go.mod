@@ -1,15 +1,17 @@
 module github.com/lucasew/contapila-go
 
-go 1.27.0
+go 1.27.4
 
 require (
 	cuelang.org/go v0.17.1
-	// lewkit is pinned to the templ v0.3.1118 regeneration from lewtec/lewkit#251
-	// until that pull request is merged.
-	github.com/a-h/templ v0.3.1118
+	// templ is held at the version lewkit@3845921's generated code targets.
+	// It still emits templ.ResolveAttributeValue/JoinURLErrs, removed in
+	// templ v0.3.1118; bump together with a lewkit regeneration that uses the
+	// sanitized API (see lewtec/lewkit#251).
+	github.com/a-h/templ v0.3.1020
 	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/dslipak/pdf v0.0.2
-	github.com/lewtec/lewkit v0.0.0-20261219034849-5006d53c9b15
+	github.com/lewtec/lewkit v0.0.0-20261222210710-3845921c6a86
 	github.com/mattn/go-isatty v0.0.24
 	github.com/modernc-tree-sitter/ccgo-tree-sitter/grammar v0.0.0
 	github.com/modernc-tree-sitter/ccgo-tree-sitter/grammar/beancount v0.0.0-20260713221032-8673315d25fc
@@ -24,7 +26,7 @@ require (
 require (
 	charm.land/bubbletea/v2 v2.0.7 // indirect
 	github.com/AndroidGoLab/binder v0.0.9 // indirect
-	github.com/a-h/parse v0.0.42 // indirect
+	github.com/a-h/parse v0.0.0-20250122154542-74294addb73e // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.0 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
@@ -42,6 +44,7 @@ require (
 	github.com/dlclark/regexp2/v2 v2.10.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/ebitengine/purego v0.11.0 // indirect
+	github.com/ekesti/limn v0.2.1 // indirect
 	github.com/emicklei/proto v1.14.3 // indirect
 	github.com/facebookincubator/go-belt v0.0.0-20250308011339-62fb7027b11f // indirect
 	github.com/fatih/color v1.19.0 // indirect
